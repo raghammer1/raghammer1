@@ -1,6 +1,6 @@
 # GitHub stats for @raghammer1
 
-Updated **2027-01-01 UTC**. These are generated snapshots, refreshed daily after the workflow is merged and enabled.
+Updated **2027-01-02 UTC**. These are generated snapshots, refreshed daily after the workflow is merged and enabled.
 
 ## Overview
 
@@ -32,7 +32,7 @@ One count per original public repository, using GitHub's detected primary langua
 
 ## Public profile activity
 
-Window: **2026-01-02 to 2027-01-01**, inclusive (365 days).
+Window: **2026-01-03 to 2027-01-02**, inclusive (365 days).
 
 | Metric | Count |
 | :--- | ---: |
